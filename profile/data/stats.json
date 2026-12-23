@@ -19,7 +19,7 @@
     },
     {
       "year": 2026,
-      "count": 382
+      "count": 383
     }
   ],
   "oss": {
@@ -60,23 +60,26 @@
     "name": "laravel-explorer",
     "url": "https://github.com/mevlutcelik/laravel-explorer",
     "description": "Laravel Explorer",
-    "language": "Blade",
-    "stars": 0,
     "pushedAt": "2026-07-19"
   },
   "createdAt": "2022-01-27T15:38:11Z",
   "followers": 25,
-  "following": 22,
+  "following": 21,
   "allTime": {
-    "contributions": 2217,
-    "commits": 387,
+    "contributions": 2218,
+    "commits": 2191,
     "prs": 26,
     "issues": 0,
     "reviews": 0,
-    "restricted": 0
+    "restricted": 1800
   },
   "recent": {
-    "contributions": 386,
+    "contributions": 387,
+    "commits": 385,
+    "prs": 0,
+    "issues": 0,
+    "reviews": 0,
+    "restricted": 352,
     "days": [
       {
         "date": "2025-12-23",
@@ -1905,38 +1908,13 @@
       },
       {
         "date": "2026-12-23",
-        "contributionCount": 1,
+        "contributionCount": 2,
         "weekday": 3
       }
     ],
-    "languageWeights": []
-  },
-  "repos": {
-    "total": 16,
-    "public": 16,
-    "private": 0,
-    "stars": 13,
-    "forks": 3,
-    "publicLanguages": [
+    "languageWeights": [
       {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 71077,
-            "node": {
-              "name": "Blade"
-            }
-          },
-          {
-            "size": 10896,
-            "node": {
-              "name": "PHP"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
+        "weight": 15,
         "edges": [
           {
             "size": 243291,
@@ -1971,12 +1949,126 @@
         ]
       },
       {
+        "weight": 13,
+        "edges": [
+          {
+            "size": 71077,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 10896,
+            "node": {
+              "name": "PHP"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 3,
+        "edges": [
+          {
+            "size": 139977,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
         "weight": 1,
         "edges": []
       },
       {
         "weight": 1,
-        "edges": []
+        "edges": [
+          {
+            "size": 554711,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 24946,
+            "node": {
+              "name": "C++"
+            }
+          },
+          {
+            "size": 19571,
+            "node": {
+              "name": "CMake"
+            }
+          },
+          {
+            "size": 2477,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 1425,
+            "node": {
+              "name": "C"
+            }
+          },
+          {
+            "size": 127,
+            "node": {
+              "name": "Kotlin"
+            }
+          },
+          {
+            "size": 38,
+            "node": {
+              "name": "Objective-C"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "repos": {
+    "total": 16,
+    "public": 16,
+    "private": 0,
+    "stars": 13,
+    "forks": 3,
+    "publicLanguages": [
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 4983,
+            "node": {
+              "name": "PHP"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 389265,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 122700,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 14077,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
       },
       {
         "weight": 1,
@@ -2006,6 +2098,72 @@
             }
           }
         ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 853125,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 60592,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 583,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 21973,
+            "node": {
+              "name": "Java"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 139977,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 71077,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 10896,
+            "node": {
+              "name": "PHP"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": []
       },
       {
         "weight": 1,
@@ -2089,21 +2247,33 @@
         "weight": 1,
         "edges": [
           {
-            "size": 853125,
+            "size": 243291,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 60329,
             "node": {
               "name": "PHP"
             }
           },
           {
-            "size": 60592,
+            "size": 36248,
             "node": {
               "name": "Blade"
             }
           },
           {
-            "size": 583,
+            "size": 12739,
             "node": {
-              "name": "JavaScript"
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 10290,
+            "node": {
+              "name": "TypeScript"
             }
           }
         ]
@@ -2115,51 +2285,6 @@
             "size": 16510,
             "node": {
               "name": "PHP"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 21973,
-            "node": {
-              "name": "Java"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 4983,
-            "node": {
-              "name": "PHP"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 389265,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 122700,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 14077,
-            "node": {
-              "name": "CSS"
             }
           }
         ]
