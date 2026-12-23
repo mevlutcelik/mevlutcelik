@@ -1,0 +1,63 @@
+name: Update profile
+
+# The bot commit only touches generated files, and pushes made with GITHUB_TOKEN never trigger workflows.
+on:
+  schedule:
+    - cron: "23 */3 * * *" # every 3 hours
+  workflow_dispatch:
+  repository_dispatch:
+    types: [content-updated] # lets the website trigger an update right after an edit
+  push:
+    branches: [main]
+    paths:
+      - "profile/**"
+      - ".github/workflows/profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: profile/package-lock.json
+
+      - name: Install dependencies
+        working-directory: profile
+        run: npm ci
+
+      - name: Generate cards
+        working-directory: profile
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }} # PROFILE_TOKEN (optional) adds private repos
+        run: node src/index.mjs
+
+      - name: Test
+        working-directory: profile
+        run: npm test
+
+      - name: Commit and push if changed
+        run: |
+          git add -A README.md README.tr.md profile/dist profile/data profile/assets/icons
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile cards"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase
+          done
+          git push

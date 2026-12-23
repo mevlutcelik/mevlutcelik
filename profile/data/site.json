@@ -1,0 +1,399 @@
+{
+  "site": {
+    "title": "Mevlüt Çelik | AI & Full Stack Developer",
+    "url": "https://mevlutcelik.com"
+  },
+  "welcome": {
+    "heading": "**Yapay zekâ** destekli, ölçeklenebilir **web** ve **mobil** çözümler geliştiriyorum.",
+    "title": "AI & Full Stack Developer"
+  },
+  "socials": [
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "link": "https://www.linkedin.com/in/mevlutcelik",
+      "icon": "linkedin"
+    },
+    {
+      "key": "github",
+      "label": "GitHub",
+      "link": "https://github.com/mevlutcelik",
+      "icon": "github"
+    },
+    {
+      "key": "instagram",
+      "label": "Instagram",
+      "link": "https://www.instagram.com/mevlut.celik23",
+      "icon": "instagram"
+    },
+    {
+      "key": "codepen",
+      "label": "Codepen",
+      "link": "https://codepen.io/mevlut",
+      "icon": "codepen"
+    },
+    {
+      "key": "email",
+      "label": "E-Posta",
+      "link": "mailto:info@mevlutcelik.com",
+      "icon": "mail"
+    },
+    {
+      "key": "cv",
+      "label": "CV'mi Görüntüle",
+      "link": "/cv/2026_cv_mevlutcelik_tr.pdf",
+      "icon": null
+    }
+  ],
+  "experiences": [
+    {
+      "position": "Yazılım Takım Lideri & Full-Stack Geliştirici",
+      "company": "Bestjobsgermany",
+      "start": "2025-12",
+      "end": null,
+      "projects": [
+        {
+          "name": "Bestjobsgermany",
+          "link": "https://www.bestjobsgermany.com"
+        },
+        {
+          "name": "Ilka Academy",
+          "link": "https://ilka.academy"
+        },
+        {
+          "name": "Trained Talent's",
+          "link": "https://trainedtalents.com/"
+        }
+      ],
+      "keywords": [
+        "Team Leadership",
+        "System Architecture",
+        "Next.js",
+        "TypeScript",
+        "Laravel",
+        "Laravel Reverb",
+        "Ollama",
+        "CUDA",
+        "MySQL",
+        "Redis",
+        "Linux",
+        "Nginx",
+        "PM2",
+        "DevOps"
+      ]
+    },
+    {
+      "position": "Software Developer",
+      "company": "Soho Teknoloji",
+      "start": "2024-08",
+      "end": "2024-12",
+      "projects": [
+        {
+          "name": "Profil Analiz Testi (PAT)",
+          "link": "https://www.pat.com.tr/"
+        },
+        {
+          "name": "TAZOF Kurs Yönetim",
+          "link": "https://www.tazof.org.tr/"
+        },
+        {
+          "name": "Oyuncu Beyinler Turnuvası",
+          "link": "https://tr.tazof.org.tr/"
+        }
+      ],
+      "keywords": [
+        "Javascript",
+        "TailwindCSS",
+        "ReactJS",
+        "NextJS",
+        "React Native",
+        "NodeJS",
+        "Vite",
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "GitHub"
+      ]
+    },
+    {
+      "position": "Software Developer",
+      "company": "Eterna Inc.",
+      "start": "2023-07",
+      "end": "2023-09",
+      "projects": [
+        {
+          "name": "Eterna",
+          "link": "https://www.eterna.net.tr/"
+        },
+        {
+          "name": "Hemengeliriz",
+          "link": "https://www.hemengeliriz.com/"
+        },
+        {
+          "name": "Hemenhizmet",
+          "link": "https://www.hemenhizmet.com/"
+        },
+        {
+          "name": "Lipyum",
+          "link": "https://www.lipyum.com/"
+        },
+        {
+          "name": "Lipyum Mobil",
+          "link": "https://play.google.com/store/apps/details?id=com.lipyum.app"
+        }
+      ],
+      "keywords": [
+        "Javascript",
+        "TailwindCSS",
+        "ReactJS",
+        "React Native",
+        "NodeJS",
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "GitHub",
+        "GitLab"
+      ]
+    },
+    {
+      "position": "Software Developer",
+      "company": "Eterna Inc.",
+      "start": "2022-04",
+      "end": "2022-10",
+      "projects": [
+        {
+          "name": "Eterna",
+          "link": "https://www.eterna.net.tr/"
+        },
+        {
+          "name": "Hemenhizmet",
+          "link": "https://www.hemenhizmet.com/"
+        },
+        {
+          "name": "Lipyum",
+          "link": "https://www.lipyum.com/"
+        },
+        {
+          "name": "Muypil",
+          "link": "https://www.muypil.com/"
+        }
+      ],
+      "keywords": [
+        "Javascript",
+        "Bootstrap",
+        "Jquery",
+        "ReactJS",
+        "NodeJS",
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "GitHub"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "key": "apt-yonetim",
+      "name": "APT Yönetim",
+      "text": "Apartman ve site yöneticilerinin aidat takibi, finansal raporlama, sakin yönetimi ve duyuru süreçlerini uçtan uca dijitalleştiren çok kiracılı (multi-tenant) bulut tabanlı SaaS platformu.",
+      "link": "https://aptyonetim.net/",
+      "keywords": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "shadcn UI",
+        "Laravel",
+        "Laravel Sanctum",
+        "Spatie Permission",
+        "MySQL",
+        "Redis"
+      ]
+    },
+    {
+      "key": "ilka-academy",
+      "name": "Ilka Academy",
+      "text": "Yapay Zeka Destekli Dil Öğrenme Platformu. Etkileşimli yapay zeka konuşma pratiği, gerçek zamanlı bildirim/sohbet altyapısı ve kişiselleştirilmiş müfredat sunan yeni nesil dil öğrenme platformu.",
+      "link": "https://ilka.academy",
+      "keywords": [
+        "Next.js",
+        "TypeScript",
+        "Laravel",
+        "Laravel Reverb",
+        "Ollama",
+        "CUDA",
+        "MySQL",
+        "Redis",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "key": "maun-mobil",
+      "name": "MAUN Mobil",
+      "text": "Muş Alparslan Üniversitesi öğrencileri ve personeli için geliştirilen, kampüs içi dijital servisleri tek çatı altında toplayan çapraz platform (cross-platform) mobil uygulama.",
+      "link": "https://play.google.com/store/apps/details?id=com.maun.mobile",
+      "keywords": [
+        "React Native",
+        "Laravel",
+        "RESTful API",
+        "MySQL",
+        "Push Notifications"
+      ]
+    },
+    {
+      "key": "laravel-explorer",
+      "name": "Laravel Explorer",
+      "text": "Laravel uygulamalarındaki API rotalarını, beklenen controller parametrelerini ve doğrulama kurallarını otomatik olarak analiz edip görselleştiren açık kaynak PHP Composer paketi.",
+      "link": "https://github.com/mevlutcelik/laravel-explorer",
+      "keywords": [
+        "PHP",
+        "Laravel",
+        "Composer",
+        "Reflection API",
+        "RESTful API",
+        "Open Source"
+      ]
+    },
+    {
+      "key": "genckampus",
+      "name": "Genç Kampüs",
+      "text": "Bu mobil uygulama, üniversitenizdeki öğrenciler ve personel için mükemmel bir yardımcıdır. Eğitim hayatınızı daha da kolaylaştırmak için tasarlanan bu uygulama, size üniversitenizle ilgili tüm bilgilere anında erişim sağlar.",
+      "link": "https://play.google.com/store/apps/details?id=com.mehasoft.maunstudent&pcampaignid=web_share",
+      "keywords": [
+        "React",
+        "React Native",
+        "NodeJS",
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "GitHub"
+      ]
+    },
+    {
+      "key": "byteopia",
+      "name": "Byteopia",
+      "text": "Bu projede, Laravel'in gücünü kullanarak modern ve kullanıcı dostu bir blog sistemi oluşturduk. İçerisinde birçok yenilikçi özellik barındıran bu sistem, kullanıcıların blog yazılarını kolayca paylaşmalarını ve yönetmelerini sağlayacak.",
+      "link": "https://byteopialab.com/",
+      "keywords": [
+        "Javascript",
+        "Bootstrap",
+        "PHP",
+        "Laravel",
+        "MySQL",
+        "GitHub"
+      ]
+    },
+    {
+      "key": "onurozcan",
+      "name": "Onur Özcan",
+      "text": "Görüntü yönetmeni olan bir müşterim için özel olarak tasarladığım kişisel web sitesi.",
+      "link": "https://onurozcan.com.tr/",
+      "keywords": [
+        "Javascript",
+        "Bootstrap",
+        "PHP",
+        "MySQL",
+        "GitHub"
+      ]
+    },
+    {
+      "key": "mirstone",
+      "name": "Mirstone",
+      "text": "Bu siteyi hazırlarken gerçekten çok keyif aldım 🥳 Müşterim için ihtiyaçlarına özel bir tasarım ve kullanıcı deneyimi sunmaya çalıştım. Minimalist 💫 ve modern 🤩 bir tasarım oluşturdum ve her şeyi mümkün olduğunca basit ve kullanıcı dostu hale getirdim.",
+      "link": "https://mirstone.com.tr/",
+      "keywords": [
+        "Javascript",
+        "Bootstrap",
+        "PHP",
+        "MySQL",
+        "GitHub"
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Algoritma Programlama ve Veri Yapılarına Giriş",
+      "issued_at": "2023-04-13",
+      "brand_image": "/images/certificates/btk-akademi.png",
+      "signature_title": "Bilgi Teknolojileri ve İletişim Kurumu İnsan Kaynakları ve Eğitim Dairesi Başkanı"
+    },
+    {
+      "name": "PHP",
+      "issued_at": "2023-04-13",
+      "brand_image": "/images/certificates/btk-akademi.png",
+      "signature_title": "Bilgi Teknolojileri ve İletişim Kurumu İnsan Kaynakları ve Eğitim Dairesi Başkanı"
+    },
+    {
+      "name": "Sıfırdan İleri Seviye Python Programlama",
+      "issued_at": "2023-04-13",
+      "brand_image": "/images/certificates/btk-akademi.png",
+      "signature_title": "Bilgi Teknolojileri ve İletişim Kurumu İnsan Kaynakları ve Eğitim Dairesi Başkanı"
+    },
+    {
+      "name": "A2 Seviye İngilizce",
+      "issued_at": "2022-12-30",
+      "brand_image": "/images/certificates/btk-akademi.png",
+      "signature_title": "Bilgi Teknolojileri ve İletişim Kurumu İnsan Kaynakları ve Eğitim Dairesi Başkanı"
+    },
+    {
+      "name": "Grafik Tasarım Eğitimi",
+      "issued_at": "2022-12-01",
+      "brand_image": "/images/certificates/daka_seffaf.png",
+      "signature_title": "Doğu Anadolu Kalkınma Ajansı Genel Sekreteri"
+    },
+    {
+      "name": "Adobe Illustrator ile Grafik Tasarım",
+      "issued_at": "2022-11-29",
+      "brand_image": "/images/certificates/btk-akademi.png",
+      "signature_title": "Bilgi Teknolojileri ve İletişim Kurumu İnsan Kaynakları ve Eğitim Dairesi Başkanı"
+    },
+    {
+      "name": "JAVASCRIPT",
+      "issued_at": "2022-11-19",
+      "brand_image": "/images/certificates/btk-akademi.png",
+      "signature_title": "Bilgi Teknolojileri ve İletişim Kurumu İnsan Kaynakları ve Eğitim Dairesi Başkanı"
+    },
+    {
+      "name": "Başlangıç Seviye İngilizce (A1)",
+      "issued_at": "2022-11-04",
+      "brand_image": "/images/certificates/btk-akademi.png",
+      "signature_title": "Bilgi Teknolojileri ve İletişim Kurumu İnsan Kaynakları ve Eğitim Dairesi Başkanı"
+    },
+    {
+      "name": "Frontend Web Development Bootcamp",
+      "issued_at": "2022-06-30",
+      "brand_image": "/images/certificates/65ddd0b63551335908fb216e_patika_logo.png",
+      "signature_title": "Patika Dev & Kodluyoruz"
+    },
+    {
+      "name": "Yazılım Test Otomasyonu",
+      "issued_at": "2022-04-18",
+      "brand_image": "/images/certificates/btk-akademi.png",
+      "signature_title": "Bilgi Teknolojileri ve İletişim Kurumu İnsan Kaynakları ve Eğitim Dairesi Başkanı"
+    },
+    {
+      "name": "PHP Backend Development Bootcamp",
+      "issued_at": "2022-04-17",
+      "brand_image": "/images/certificates/65ddd0b63551335908fb216e_patika_logo.png",
+      "signature_title": "Patika Dev & Kodluyoruz"
+    },
+    {
+      "name": "Web Sitesi Kullanılabilirliği",
+      "issued_at": "2021-12-24",
+      "brand_image": "/images/certificates/btk-akademi.png",
+      "signature_title": "Bilgi Teknolojileri ve İletişim Kurumu İnsan Kaynakları ve Eğitim Dairesi Başkanı"
+    },
+    {
+      "name": "HTML5 ile Web Geliştirme",
+      "issued_at": "2021-06-15",
+      "brand_image": "/images/certificates/btk-akademi.png",
+      "signature_title": "Bilgi Teknolojileri ve İletişim Kurumu İnsan Kaynakları ve Eğitim Dairesi Başkanı"
+    },
+    {
+      "name": "CSS",
+      "issued_at": "2020-09-29",
+      "brand_image": "/images/certificates/btk-akademi.png",
+      "signature_title": "Bilgi Teknolojileri ve İletişim Kurumu İnsan Kaynakları ve Eğitim Dairesi Başkanı"
+    }
+  ]
+}

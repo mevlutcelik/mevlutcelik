@@ -1,0 +1,37 @@
+{
+  "_note": "Only what api.mevlutcelik.com does not provide. Projects, experience, certificates, title, tagline and social links come from the API.",
+  "handle": "mevlutcelik",
+  "api": "https://api.mevlutcelik.com/api",
+  "buildingSince": "2014-01",
+  "location": { "en": "Trabzon, Türkiye", "tr": "Trabzon, Türkiye" },
+  "availability": { "en": "Open to collaboration", "tr": "İş birliğine açık" },
+  "education": [
+    {
+      "school": { "en": "Karadeniz Technical University", "tr": "Karadeniz Teknik Üniversitesi" },
+      "degree": { "en": "M.Sc. in Software Engineering (with thesis)", "tr": "Yazılım Mühendisliği, tezli yüksek lisans" },
+      "year": { "en": "2026-now", "tr": "2026-devam" }
+    },
+    {
+      "school": { "en": "Muş Alparslan University", "tr": "Muş Alparslan Üniversitesi" },
+      "degree": { "en": "B.Sc. in Information Systems and Technologies, GPA 3.59/4.00", "tr": "Bilişim Sistemleri ve Teknolojileri, lisans, ortalama 3,59/4,00" },
+      "year": { "en": "2022-2026", "tr": "2022-2026" }
+    }
+  ],
+  "issuers": {
+    "btk-akademi": "BTK Akademi",
+    "daka": "DAKA",
+    "patika": "Patika"
+  },
+  "skillicons": {
+    "dev": "ts,js,react,nextjs,vue,tailwind,php,laravel,nodejs,expressjs,cs,dotnet,html,css",
+    "infra": "docker,githubactions,nginx,cloudflare,linux,mysql,postgres,mongodb,redis",
+    "ai": "py,pytorch,tensorflow,matlab,raspberrypi",
+    "tools": "git,github,gitlab"
+  },
+  "projects_auto": { "enabled": true, "limit": 6, "exclude": ["mevlutcelik"] },
+  "linkedin": {
+    "experience": "https://www.linkedin.com/in/mevlutcelik/details/experience/"
+  },
+  "wakatime": null,
+  "oss": { "exclude": [] }
+}

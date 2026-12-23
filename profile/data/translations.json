@@ -1,0 +1,95 @@
+{
+  "**Yapay zekâ** destekli, ölçeklenebilir **web** ve **mobil** çözümler geliştiriyorum.": {
+    "en": "I build AI-powered, scalable web and mobile solutions."
+  },
+  "Yazılım Takım Lideri & Full-Stack Geliştirici": {
+    "en": "Software Team Lead & Full-Stack Developer"
+  },
+  "Profil Analiz Testi (PAT)": {
+    "en": "Profile Analysis Test (PAT)"
+  },
+  "TAZOF Kurs Yönetim": {
+    "en": "TAZOF Course Management"
+  },
+  "Oyuncu Beyinler Turnuvası": {
+    "en": "Gamer Minds Tournament"
+  },
+  "Lipyum Mobil": {
+    "en": "Lipyum Mobile"
+  },
+  "Apartman ve site yöneticilerinin aidat takibi, finansal raporlama, sakin yönetimi ve duyuru süreçlerini uçtan uca dijitalleştiren çok kiracılı (multi-tenant) bulut tabanlı SaaS platformu.": {
+    "en": "Multi-tenant SaaS for apartment managers: dues, finances and residents.",
+    "tr": "Apartman ve siteler için aidat, finans ve sakin yönetimi sunan çok kiracılı SaaS."
+  },
+  "Yapay Zeka Destekli Dil Öğrenme Platformu. Etkileşimli yapay zeka konuşma pratiği, gerçek zamanlı bildirim/sohbet altyapısı ve kişiselleştirilmiş müfredat sunan yeni nesil dil öğrenme platformu.": {
+    "en": "AI-powered language learning with speaking practice, live chat and a personal curriculum.",
+    "tr": "Yapay zekâ ile konuşma pratiği ve kişisel müfredat sunan dil öğrenme platformu."
+  },
+  "Muş Alparslan Üniversitesi öğrencileri ve personeli için geliştirilen, kampüs içi dijital servisleri tek çatı altında toplayan çapraz platform (cross-platform) mobil uygulama.": {
+    "en": "Cross-platform app bringing Muş Alparslan University campus services together.",
+    "tr": "Muş Alparslan Üniversitesi’nin kampüs servislerini tek çatıda toplayan uygulama."
+  },
+  "Laravel uygulamalarındaki API rotalarını, beklenen controller parametrelerini ve doğrulama kurallarını otomatik olarak analiz edip görselleştiren açık kaynak PHP Composer paketi.": {
+    "en": "Open-source Composer package that maps Laravel API routes, parameters and validation rules.",
+    "tr": "Laravel API rotalarını ve doğrulama kurallarını görselleştiren açık kaynak paket."
+  },
+  "Bu mobil uygulama, üniversitenizdeki öğrenciler ve personel için mükemmel bir yardımcıdır. Eğitim hayatınızı daha da kolaylaştırmak için tasarlanan bu uygulama, size üniversitenizle ilgili tüm bilgilere anında erişim sağlar.": {
+    "en": "Mobile companion giving university students and staff instant campus information.",
+    "tr": "Öğrenci ve personelin üniversiteyle ilgili bilgilere anında ulaştığı mobil uygulama."
+  },
+  "Bu projede, Laravel'in gücünü kullanarak modern ve kullanıcı dostu bir blog sistemi oluşturduk. İçerisinde birçok yenilikçi özellik barındıran bu sistem, kullanıcıların blog yazılarını kolayca paylaşmalarını ve yönetmelerini sağlayacak.": {
+    "en": "Modern blog system built with Laravel for sharing and managing posts.",
+    "tr": "Yazı paylaşmayı ve yönetmeyi kolaylaştıran Laravel tabanlı modern blog sistemi."
+  },
+  "Görüntü yönetmeni olan bir müşterim için özel olarak tasarladığım kişisel web sitesi.": {
+    "en": "Custom personal website for a director of photography.",
+    "tr": "Görüntü yönetmeni bir müşterim için özel tasarlanmış kişisel web sitesi."
+  },
+  "Bu siteyi hazırlarken gerçekten çok keyif aldım 🥳 Müşterim için ihtiyaçlarına özel bir tasarım ve kullanıcı deneyimi sunmaya çalıştım. Minimalist 💫 ve modern 🤩 bir tasarım oluşturdum ve her şeyi mümkün olduğunca basit ve kullanıcı dostu hale getirdim.": {
+    "en": "Minimal, modern and easy-to-use website tailored to a client’s needs.",
+    "tr": "Müşterimin ihtiyaçlarına özel, minimalist ve kullanımı kolay web sitesi."
+  },
+  "Algoritma Programlama ve Veri Yapılarına Giriş": {
+    "en": "Introduction to Algorithms and Data Structures"
+  },
+  "PHP": {
+    "en": "PHP"
+  },
+  "Sıfırdan İleri Seviye Python Programlama": {
+    "en": "Python Programming from Scratch to Advanced"
+  },
+  "A2 Seviye İngilizce": {
+    "en": "English, Level A2"
+  },
+  "Grafik Tasarım Eğitimi": {
+    "en": "Graphic Design Training"
+  },
+  "Adobe Illustrator ile Grafik Tasarım": {
+    "en": "Graphic Design with Adobe Illustrator"
+  },
+  "JAVASCRIPT": {
+    "en": "JavaScript",
+    "tr": "JavaScript"
+  },
+  "Başlangıç Seviye İngilizce (A1)": {
+    "en": "Beginner English (A1)"
+  },
+  "Frontend Web Development Bootcamp": {
+    "en": "Frontend Web Development Bootcamp"
+  },
+  "Yazılım Test Otomasyonu": {
+    "en": "Software Test Automation"
+  },
+  "PHP Backend Development Bootcamp": {
+    "en": "PHP Backend Development Bootcamp"
+  },
+  "Web Sitesi Kullanılabilirliği": {
+    "en": "Website Usability"
+  },
+  "HTML5 ile Web Geliştirme": {
+    "en": "Web Development with HTML5"
+  },
+  "CSS": {
+    "en": "CSS"
+  }
+}

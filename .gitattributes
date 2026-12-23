@@ -1,0 +1,6 @@
+* text=auto
+*.svg text eol=lf
+*.md text eol=lf
+*.woff binary
+*.woff2 binary
+profile/dist/** linguist-generated
