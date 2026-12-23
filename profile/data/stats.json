@@ -7,19 +7,19 @@
     },
     {
       "year": 2023,
-      "count": 142
+      "count": 9
     },
     {
       "year": 2024,
-      "count": 427
+      "count": 224
     },
     {
       "year": 2025,
-      "count": 443
+      "count": 398
     },
     {
       "year": 2026,
-      "count": 383
+      "count": 363
     }
   ],
   "oss": {
@@ -66,20 +66,20 @@
   "followers": 25,
   "following": 21,
   "allTime": {
-    "contributions": 2218,
-    "commits": 2191,
-    "prs": 26,
+    "contributions": 1817,
+    "commits": 1791,
+    "prs": 25,
     "issues": 0,
     "reviews": 0,
-    "restricted": 1800
+    "restricted": 1424
   },
   "recent": {
-    "contributions": 387,
-    "commits": 385,
+    "contributions": 367,
+    "commits": 365,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
-    "restricted": 352,
+    "restricted": 332,
     "days": [
       {
         "date": "2025-12-23",
@@ -203,7 +203,7 @@
       },
       {
         "date": "2026-01-16",
-        "contributionCount": 3,
+        "contributionCount": 2,
         "weekday": 5
       },
       {
@@ -563,12 +563,12 @@
       },
       {
         "date": "2026-03-29",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
         "date": "2026-03-30",
-        "contributionCount": 10,
+        "contributionCount": 11,
         "weekday": 1
       },
       {
@@ -1198,7 +1198,7 @@
       },
       {
         "date": "2026-08-03",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
@@ -1738,12 +1738,12 @@
       },
       {
         "date": "2026-11-19",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
         "date": "2026-11-20",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -1753,7 +1753,7 @@
       },
       {
         "date": "2026-11-22",
-        "contributionCount": 4,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
@@ -1788,7 +1788,7 @@
       },
       {
         "date": "2026-11-29",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
@@ -1863,7 +1863,7 @@
       },
       {
         "date": "2026-12-14",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
@@ -1888,12 +1888,12 @@
       },
       {
         "date": "2026-12-19",
-        "contributionCount": 6,
+        "contributionCount": 1,
         "weekday": 6
       },
       {
         "date": "2026-12-20",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
@@ -1908,7 +1908,7 @@
       },
       {
         "date": "2026-12-23",
-        "contributionCount": 2,
+        "contributionCount": 1,
         "weekday": 3
       }
     ],
