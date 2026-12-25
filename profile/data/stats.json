@@ -67,25 +67,20 @@
   "following": 21,
   "allTime": {
     "contributions": 1821,
-    "commits": 1795,
+    "commits": 1794,
     "prs": 25,
     "issues": 0,
     "reviews": 0,
-    "restricted": 1428
+    "restricted": 1427
   },
   "recent": {
-    "contributions": 371,
-    "commits": 369,
+    "contributions": 370,
+    "commits": 368,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
-    "restricted": 336,
+    "restricted": 335,
     "days": [
-      {
-        "date": "2025-12-24",
-        "contributionCount": 1,
-        "weekday": 3
-      },
       {
         "date": "2025-12-25",
         "contributionCount": 0,
@@ -1910,6 +1905,11 @@
         "date": "2026-12-24",
         "contributionCount": 4,
         "weekday": 4
+      },
+      {
+        "date": "2026-12-25",
+        "contributionCount": 0,
+        "weekday": 5
       }
     ],
     "languageWeights": [
