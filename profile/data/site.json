@@ -228,6 +228,31 @@
       ]
     },
     {
+      "key": "mehasoft-mail",
+      "name": "Mehasoft Mail",
+      "text": "Gmail, Outlook ya da kendi alan adınızdaki e-posta hesabını tek yerden yönetmenizi sağlayan, yapay zekâ destekli web posta istemcisi.",
+      "link": "https://mail.mehasoft.com.tr",
+      "keywords": [
+        "Next.js",
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "Framer Motion",
+        "Tiptap",
+        "Radix UI",
+        "Node.js",
+        "IMAP",
+        "SMTP",
+        "ImapFlow",
+        "Nodemailer",
+        "MySQL",
+        "Redis",
+        "BullMQ",
+        "Server-Sent Events",
+        "PM2"
+      ]
+    },
+    {
       "key": "maun-mobil",
       "name": "MAUN Mobil",
       "text": "Muş Alparslan Üniversitesi öğrencileri ve personeli için geliştirilen, kampüs içi dijital servisleri tek çatı altında toplayan çapraz platform (cross-platform) mobil uygulama.",

@@ -91,5 +91,9 @@
   },
   "CSS": {
     "en": "CSS"
+  },
+  "Gmail, Outlook ya da kendi alan adınızdaki e-posta hesabını tek yerden yönetmenizi sağlayan, yapay zekâ destekli web posta istemcisi.": {
+    "en": "An AI-powered webmail client that lets you manage your Gmail, Outlook, or custom domain email account from a single place.",
+    "auto": true
   }
 }
