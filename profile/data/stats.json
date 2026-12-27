@@ -19,7 +19,7 @@
     },
     {
       "year": 2026,
-      "count": 367
+      "count": 376
     }
   ],
   "oss": {
@@ -66,31 +66,21 @@
   "followers": 25,
   "following": 21,
   "allTime": {
-    "contributions": 1821,
-    "commits": 1794,
+    "contributions": 1830,
+    "commits": 1803,
     "prs": 25,
     "issues": 0,
     "reviews": 0,
-    "restricted": 1427
+    "restricted": 1436
   },
   "recent": {
-    "contributions": 370,
-    "commits": 368,
+    "contributions": 379,
+    "commits": 377,
     "prs": 0,
     "issues": 0,
     "reviews": 0,
-    "restricted": 335,
+    "restricted": 344,
     "days": [
-      {
-        "date": "2025-12-26",
-        "contributionCount": 0,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-27",
-        "contributionCount": 0,
-        "weekday": 6
-      },
       {
         "date": "2025-12-28",
         "contributionCount": 0,
@@ -1910,6 +1900,11 @@
         "date": "2026-12-26",
         "contributionCount": 0,
         "weekday": 6
+      },
+      {
+        "date": "2026-12-27",
+        "contributionCount": 9,
+        "weekday": 0
       }
     ],
     "languageWeights": [
