@@ -82,11 +82,6 @@
     "restricted": 344,
     "days": [
       {
-        "date": "2025-12-28",
-        "contributionCount": 0,
-        "weekday": 0
-      },
-      {
         "date": "2025-12-29",
         "contributionCount": 3,
         "weekday": 1
@@ -1910,6 +1905,11 @@
         "date": "2026-12-28",
         "contributionCount": 3,
         "weekday": 1
+      },
+      {
+        "date": "2026-12-29",
+        "contributionCount": 0,
+        "weekday": 2
       }
     ],
     "languageWeights": [
